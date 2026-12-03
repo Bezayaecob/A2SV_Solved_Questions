@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0821-shortest-distance-to-a-character) |
+| [0905-sort-array-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0905-sort-array-by-parity) |
 | [1652-defuse-the-bomb](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/1652-defuse-the-bomb) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0844-backspace-string-compare](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0844-backspace-string-compare) |
+| [0905-sort-array-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0917-reverse-only-letters) |
 | [1332-remove-palindromic-subsequences](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/1332-remove-palindromic-subsequences) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
+| [0905-sort-array-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0905-sort-array-by-parity) |
 ## Depth-First Search
 |  |
 | ------- |
