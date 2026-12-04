@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3340-check-balanced-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3340-check-balanced-string) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [4030-check-ascii-palindromic](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/4030-check-ascii-palindromic) |
 ## Stack
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1332-remove-palindromic-subsequences](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/1332-remove-palindromic-subsequences) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [4030-check-ascii-palindromic](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/4030-check-ascii-palindromic) |
 ## Hash Table
 |  |
 | ------- |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
+| [4030-check-ascii-palindromic](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/4030-check-ascii-palindromic) |
 ## Sorting
 |  |
 | ------- |
