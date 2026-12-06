@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0541-reverse-string-ii) |
 | [0709-to-lower-case](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0709-to-lower-case) |
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
+| [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0844-backspace-string-compare](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0844-backspace-string-compare) |
 | [0880-decoded-string-at-index](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0880-decoded-string-at-index) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
+| [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0905-sort-array-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0905-sort-array-by-parity) |
 | [1652-defuse-the-bomb](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/1652-defuse-the-bomb) |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
 | [0500-keyboard-row](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0500-keyboard-row) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
+| [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
+| [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 ## Tree
 |  |
 | ------- |
