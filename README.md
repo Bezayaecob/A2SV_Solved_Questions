@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0905-sort-array-by-parity) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -209,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0459-repeated-substring-pattern) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 <!---LeetCode Topics End-->
