@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0500-keyboard-row) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
 | [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0821-shortest-distance-to-a-character) |
