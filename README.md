@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
 | [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0821-shortest-distance-to-a-character) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0905-sort-array-by-parity) |
 ## Depth-First Search
 |  |
