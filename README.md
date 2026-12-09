@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0205-isomorphic-strings) |
+| [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0482-license-key-formatting) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [0500-keyboard-row](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0500-keyboard-row) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
@@ -125,12 +127,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [4030-check-ascii-palindromic](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/4030-check-ascii-palindromic) |
 ## Sorting
 |  |
 | ------- |
 | [0018-4sum](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0018-4sum) |
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
