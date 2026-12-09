@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0459-repeated-substring-pattern) |
+| [0481-magical-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0504-base-7) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0481-magical-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0481-magical-string) |
 | [0541-reverse-string-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0541-reverse-string-ii) |
 | [0611-valid-triangle-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0611-valid-triangle-number) |
 | [0809-expressive-words](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0809-expressive-words) |
