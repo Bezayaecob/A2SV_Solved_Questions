@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1332-remove-palindromic-subsequences](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/1332-remove-palindromic-subsequences) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2129-capitalize-the-title](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2129-capitalize-the-title) |
+| [2351-first-letter-to-appear-twice](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2351-first-letter-to-appear-twice) |
 | [2810-faulty-keyboard](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2810-faulty-keyboard) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2351-first-letter-to-appear-twice](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2351-first-letter-to-appear-twice) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
+| [2351-first-letter-to-appear-twice](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2351-first-letter-to-appear-twice) |
 | [4030-check-ascii-palindromic](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/4030-check-ascii-palindromic) |
 ## Sorting
 |  |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
+| [2351-first-letter-to-appear-twice](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2351-first-letter-to-appear-twice) |
 ## Tree
 |  |
 | ------- |
