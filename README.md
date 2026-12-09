@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0205-isomorphic-strings) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0459-repeated-substring-pattern) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0389-find-the-difference) |
 | [0500-keyboard-row](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0500-keyboard-row) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [0819-most-common-word](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0819-most-common-word) |
 ## Tree
@@ -218,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Bezayaecob/A2SV_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
